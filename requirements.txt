@@ -1,2 +1,2 @@
-openreward[search]>=0.1.174
+openreward[search]>=0.1.175
 pydantic>=2.0
